@@ -1,0 +1,6 @@
+{
+  "atlas": {"start": 0, "end": 3, "value": 5},
+  "birch": {"start": 2, "end": 5, "value": 9},
+  "cedar": {"start": 3, "end": 6, "value": 6},
+  "dune":  {"start": 6, "end": 8, "value": 4}
+}
